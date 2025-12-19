@@ -1,0 +1,23 @@
+<div class="title">
+  <div class="tabs">
+    <div 
+      class="tab" 
+      [class.active]="selectedTab === Tabs.Today" 
+      (click)="selectTab(Tabs.Today)">
+      Today
+    </div>
+    <div 
+      class="tab" 
+      [class.active]="selectedTab === Tabs.Daily7" 
+      (click)="selectTab(Tabs.Daily7)">
+      Daily
+    </div>
+  </div>
+</div>
+
+@if (selectedTab === Tabs.Today) {
+  <app-today></app-today>
+}
+@else {
+  <app-daily></app-daily>
+}

@@ -1,0 +1,41 @@
+.weather-container {
+  display: flex;
+  flex-direction: row;
+  margin-top: 28px;
+  font-family: 'Poppins', sans-serif;
+  gap: 20px;
+  justify-content: center;
+}
+
+@media all and (min-width: 570px) and (max-width: 870px) {
+  .weather-container {
+  display: flex;
+  flex-direction: column;
+  margin-top: 28px;
+  font-family: 'Poppins', sans-serif;
+  gap: 20px;
+  justify-content: center;
+  background: #ffffff;
+  border-radius: 13px;
+  box-shadow: 0 0 10px rgb(198, 198, 198);
+  margin: 10px;
+  padding-top: 5px;
+  }
+}
+
+@media all and (min-width: 0) and (max-width: 570px) {
+  .weather-container {
+  display: flex;
+  flex-direction: column;
+  margin-top: 28px;
+  font-family: 'Poppins', sans-serif;
+  gap: 10px;
+  justify-content: center;
+  background: #ffffff;
+  border-radius: 13px;
+  box-shadow: 0 0 10px rgb(198, 198, 198);
+  margin: 10px;
+  padding-top: 5px;
+  }
+}
+

@@ -1,0 +1,18 @@
+<div class="weather-card">
+  <p class="date">{{ formattedDate }}</p>
+  <div class="weather-info">
+    <div class="temp-info">
+      <h1 class="temp">{{ maxTemp }}°</h1>
+      <p class="low-temp">{{ minTemp }}°↓</p>
+    </div>
+    <p class="date-small">{{ formattedDate }}</p>
+    <div *ngIf="oneDayForecast?.weather?.icon" class="icon">
+      <img
+        class="sun"
+        alt="sun"
+        [src]="'img/weather-icons/' + oneDayForecast?.weather?.icon + '.png'"
+      >
+      <p class="weather-text">{{ oneDayForecast?.weather?.description }}</p>
+  </div>
+</div>
+<div class="line"></div>

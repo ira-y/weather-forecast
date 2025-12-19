@@ -1,0 +1,22 @@
+<div class="background">
+  <div class="content">
+    <h1 class="logo">Forecast</h1>
+    <p class="title-text">The only weather forecast you need</p>
+    <span class="line"></span>
+
+    <div class="info">
+      <input 
+        type="text" 
+        class="input" 
+        placeholder="Enter location" 
+        [formControl]="inputText">
+        <button class="search-btn" (click)="search()">
+
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+        @if (!(geolocationService.city$ | async)) {
+          <p class="error-text">Город не определён. Введите город для прогноза погоды.</p>
+        }
+    </div>
+  </div>
+</div>

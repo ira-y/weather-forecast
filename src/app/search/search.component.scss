@@ -1,0 +1,142 @@
+.background {
+  background-image: url('../../../public/img/back.png'); 
+  width: 100%; 
+  height: 42vh; 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white; 
+  text-align: center;
+  position: relative;
+  box-shadow:  3px 3px 3px rgba(119, 119, 119, 0.397);
+}
+
+.content {
+  z-index: 1; 
+}
+
+.background::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 0;
+}
+
+.title-text {
+  font-family: "Helvetica Neue", sans-serif; 
+  font-size: 26px;
+  margin: 0;
+}
+
+.input {
+  height: 30px;
+  width: 240px;
+  border-radius: 4px;
+  background-color: rgba(255, 255, 255, 0.449);
+  border: none;
+  color: white;
+  margin-top: 15px;
+  padding-left: 7px;
+  font-family: 'Poppins', sans-serif; 
+}
+
+input::placeholder {
+  color: white; 
+  opacity: 1;
+  font-family: 'Poppins', sans-serif;
+}
+
+.input:focus {
+  outline: none;
+}
+
+.logo {
+  position: absolute;
+  top: 13px; 
+  left: 20px;
+  margin: 0;
+  font-family: 'Poppins', sans-serif; 
+  font-size: 28px;
+  font-weight: 300; 
+  color: white; 
+  text-transform: lowercase; 
+}
+
+.line {
+  display: inline-block;
+  width: 75px;
+  height: 1px;
+  border-radius: 10px;
+  background-color: #ffffff;
+  margin-bottom: 5px;
+}
+
+.search-btn {
+  background-color: rgba(255, 255, 255, 0.449);
+  border: none;
+  border-radius: 4px;
+  height: 32px;
+  margin-left: 5px;
+  transition: background-color 0.3s ease;
+  width: 33px;
+}
+
+.search-btn:hover{
+  background-color: rgb(193, 192, 192);
+}
+
+.error-text {
+  font-size: 10px;
+  font-family: 'Poppins', sans-serif; 
+}
+
+@media all and (min-width: 0) and (max-width: 570px) {
+  .background {
+    background-image: url('../../../public/img/back.png'); 
+    width: 100%; 
+    height: 33vh; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white; 
+    text-align: center;
+    position: relative;
+    box-shadow:  3px 3px 3px rgba(119, 119, 119, 0.397);
+  }
+
+  .logo{
+    font-size: 24px;
+  }
+
+  .title-text {
+    font-size: 20.5px;
+  }
+}
+
+@media all and (min-width: 570px) and (max-width: 870px) {
+  .background {
+    background-image: url('../../../public/img/back.png'); 
+    width: 100%; 
+    height: 35vh; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white; 
+    text-align: center;
+    position: relative;
+    box-shadow:  3px 3px 3px rgba(119, 119, 119, 0.397);
+  }
+
+  .logo{
+    font-size: 24px;
+  }
+
+  .title-text {
+    font-size: 22px;
+  }
+}
+

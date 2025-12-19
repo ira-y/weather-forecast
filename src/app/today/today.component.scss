@@ -1,0 +1,144 @@
+.weather-container {
+  width: 700px;
+  padding: 80px;
+  padding-top: 0px;
+  padding-bottom: 10px;
+  margin: 20px auto;
+  background-color: #ffffff; 
+  border-radius: 20px;
+  font-family: 'Poppins', sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-shadow: 0 0 10px rgb(198, 198, 198);
+}
+
+.weather-header {
+  font-size: 16px;
+  color: #444343;
+  font-weight: 500;
+}
+
+.weather-main {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  border-radius: 15px;
+}
+
+.temperature {
+  text-align: left;
+}
+
+.temperature h1 {
+  font-size: 48px;
+  margin: 0;
+}
+
+.temperature p {
+  font-size: 14px;
+  margin: 5px 0 0;
+  color: #777;
+}
+
+.icon {
+  text-align: center;
+}
+
+.weather-icon {
+  width: 93px;
+  height: 93px;
+  margin: 0 auto;
+}
+
+.icon p {
+  margin-top: 5px;
+  color: #555;
+  font-size: 15.5px;
+}
+
+.weather-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  padding: 10px 20px;
+}
+
+.second-info {
+  text-align: center;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+p {
+  font-weight: 200;
+  color: #444343;
+}
+
+@media all and (min-width: 0) and (max-width: 570px) {
+  .weather-container {
+    width: 95%;
+    padding: 0px;
+    padding-top: 0px;
+    padding-bottom: 10px;
+    margin: 13px auto;
+    background-color: #ffffff; 
+    border-radius: 20px;
+    font-family: 'Poppins', sans-serif;
+    margin: 10px;
+  }
+
+  .second-info {
+    text-align: center;
+    font-size: 14px;
+    font-weight: 500;
+  }
+
+  .weather-footer {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    width: 100%;
+    padding: 20px 0px;
+  }
+
+  .weather-main {
+    margin-bottom: 8px;
+    margin-top: 10px;
+    justify-content: space-around;
+  }
+
+  .weather-header {
+    margin-top: 8px;
+  }
+}
+
+@media all and (min-width: 570px) and (max-width: 870px) {
+  .weather-container {
+    width: 500px;
+    padding: 30px;
+    padding-top: 0px;
+    padding-bottom: 10px;
+    margin: 20px auto;
+    background-color: #ffffff; 
+    border-radius: 20px;
+    font-family: 'Poppins', sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .weather-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding: 20px 0px;
+  }
+
+  .weather-main {
+    justify-content: space-between;
+  }
+}

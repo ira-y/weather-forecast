@@ -1,0 +1,7 @@
+<div class="weather-container">
+  @for (oneDay of (weatherService.forecastSevenDays$ | async); track $index) {
+    <app-day [oneDayForecast]="oneDay"></app-day>
+  } @empty {
+    Loading forecast...
+  }
+</div>

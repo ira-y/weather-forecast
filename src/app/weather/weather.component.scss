@@ -1,0 +1,42 @@
+.title {
+  font-size: 21px;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 400;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 14px;
+}
+
+.tabs {
+  position: relative;
+  display: flex;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.tab {
+  padding: 5px 15px; 
+  font-weight: 500;
+  cursor: pointer;
+  transition: color 0.3s ease-in-out;
+  position: relative;
+}
+.active {
+  border-bottom: 2px solid #005fb2;
+}
+
+.line {
+  position: absolute;
+  bottom: -5px;
+  height: 2px;
+  border-radius: 10px;
+  background-color: #005fb2;
+}
+
+
+@media all and (min-width: 0) and (max-width: 570px) {
+  .title {
+    margin-top: 10px;
+  }
+}
